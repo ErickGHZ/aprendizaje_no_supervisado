@@ -1,0 +1,47 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# pip cache
+pip-log.txt
+pip-delete-this-directory.txt
+
+# virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+.python-version
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+# mypy
+.mypy_cache/
+
+# Pyre type checker
+.pyre/
+
+# Cython build
+cython_debug/
+
+venv/
+.venv/
+.venv
+__pycache__/
+*.pyc
+*.pyo
+.venv
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
